@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>login and sign up</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background-image:url('https://i.ibb.co/yFSGR8Cd/Screenshot-20260126-220324.jpg');
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(5px);
+}
+
+.container{
+position:relative;
+z-index:2;
+width:90%;
+max-width:420px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:40px;
+color:white;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.logo{
+width:90px;
+height:90px;
+border-radius:50%;
+border:3px solid white;
+margin-bottom:15px;
+}
+
+h2{
+margin-bottom:20px;
+}
+
+.input-group{
+margin-bottom:12px;
+text-align:left;
+}
+
+.input-group input,
+.input-group select{
+width:100%;
+padding:10px;
+border:none;
+border-bottom:2px solid rgba(255,255,255,0.4);
+background:transparent;
+color:white;
+outline:none;
+}
+
+.input-group select{
+background:white;
+color:black;
+}
+
+.btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:30px;
+background:linear-gradient(to right,#00c6ff,#0072ff);
+color:white;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+}
+
+.btn-register{
+background:linear-gradient(to right,#FFD700,#FFA500);
+color:#003366;
+}
+
+.toggle{
+margin-top:20px;
+font-size:14px;
+}
+
+.toggle a{
+color:gold;
+cursor:pointer;
+text-decoration:none;
+}
+
+.form{
+display:none;
+}
+
+.active{
+display:block;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<img src="https://i.ibb.co/yBYJ4Xzd/FB-IMG-1769435473134.jpg" class="logo">
+
+<!-- LOGIN FORM -->
+
+<div id="loginForm" class="form active">
+
+<h2>RNHS Login</h2>
+
+<form action="main.html">
+
+<div class="input-group">
+<input type="text" placeholder="Email or Username" required>
+</div>
+
+<div class="input-group">
+<input type="password" placeholder="Password" required>
+</div>
+
+<button class="btn"><a href="main page.html">Log In</a></button>
+
+</form>
+
+<div class="toggle">
+New Student?
+<a onclick="showSignup()">Sign Up</a>
+</div>
+
+</div>
+
+<!-- SIGNUP FORM -->
+
+<div id="signupForm" class="form">
+
+<h2>RNHS Registration</h2>
+
+<form action="main page.html" onsubmit="alert('Registration Successful!')">
+
+<div class="input-group">
+<input type="text" placeholder="Full Name" required>
+</div>
+
+<div class="input-group">
+<input type="tel" placeholder="Phone Number" required>
+</div>
+
+<div class="input-group">
+<select required>
+<option disabled selected>Choose Strand</option>
+<option>TVL</option>
+<option>STEM</option>
+<option>ICT</option>
+<option>GAS</option>
+<option>HUMSS</option>
+</select>
+</div>
+
+<div class="input-group">
+<input type="email" placeholder="Email Address" required>
+</div>
+
+<div class="input-group">
+<input type="password" placeholder="Create Password" required>
+</div>
+
+<button class="btn btn-register">Register</button>
+
+</form>
+
+<div class="toggle">
+Already have an account?
+<a onclick="showLogin()">Login</a>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function showSignup(){
+document.getElementById("loginForm").classList.remove("active");
+document.getElementById("signupForm").classList.add("active");
+}
+
+function showLogin(){
+document.getElementById("signupForm").classList.remove("active");
+document.getElementById("loginForm").classList.add("active");
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rosales National High School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#eef1f7;
+}
+
+/* NAV BAR */
+.navbar{
+  background:#143c8a;
+  padding:10px 0;
+}
+
+.navbar ul{
+  display:flex;
+  justify-content:center;
+  list-style:none;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+.navbar ul li a{
+  color:#fff;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:500;
+}
+
+/* HEADER TITLE */
+.header{
+  background:#4a7df0;
+  color:#fff;
+  text-align:center;
+  padding:12px;
+  font-weight:700;
+}
+
+/* MAIN CONTAINER */
+.container{
+  width:95%;
+  max-width:900px;
+  margin:15px auto;
+}
+
+/* IMAGE */
+.school-img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+/* CARD SECTION */
+.card{
+  background:#fff;
+  border-radius:12px;
+  padding:20px;
+  margin-bottom:18px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+  text-align:center;
+}
+
+.card h2{
+  color:#143c8a;
+  font-size:16px;
+  margin-bottom:10px;
+  position:relative;
+}
+
+.card h2::after{
+  content:"";
+  width:40px;
+  height:3px;
+  background:#4a7df0;
+  display:block;
+  margin:6px auto;
+  border-radius:5px;
+}
+
+.card p{
+  font-size:13px;
+  line-height:1.6;
+  color:#333;
+}
+
+/* BUTTONS */
+.btn-group{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:12px;
+}
+
+.btn{
+  background:black;
+  border:none;
+  padding:8px 18px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:500;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  font-size:12px;
+  color:#666;
+  padding:15px 0;
+}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  color:white;
+  text-align:center;
+}
+
+header{
+  padding:80px 20px;
+}
+
+h1{
+  font-size:3em;
+  animation:fadeDown 1s ease;
+}
+
+p{
+  opacity:0;
+  animation:fadeUp 1s ease forwards;
+  animation-delay:0.5s;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 20px;
+  border:none;
+  border-radius:8px;
+  background:blue;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  transition:transform .2s;
+}
+
+button:hover{
+  transform:scale(1.1);
+}
+
+/* animations */
+@keyframes fadeDown{
+  from{opacity:0; transform:translateY(-50px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(50px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Vision & Mission</a></li>
+    <li><a href="#">About RNHS</a></li>
+    <li><a href="#">Strands</a></li>
+    <li><a href="#">Facilities</a></li>
+    <li><a href="#">History</a></li>
+  </ul>
+</div>
+
+<div class="header">
+  ROSALES NATIONAL HIGH SCHOOL
+</div>
+
+<div class="container">
+
+  <!-- IMAGE -->
+  <img src="c:\Users\Admin\Desktop\shula websites\482325323_122154438896378960_7451802543916062330_n.jpg" class="school-img" alt="RNHS">
+
+  <!-- WELCOME -->
+  <div class="card">
+    <h2>WELCOME TO RNHS</h2>
+    <p>
+      A place where learning, growth, and excellence begin.<br>
+      We are glad to have you here.
+    </p>
+  </div>
+
+  <!-- VISION & MISSION -->
+  <div class="card">
+    <h2>VISION & MISSION</h2>
+    <p><b>Vision:</b> RNHS envisions learners who are globally competitive, morally upright, and committed to lifelong learning.</p>
+    <p><b>Mission:</b> To provide quality education through competent teachers, supportive environment, and holistic student development.</p>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="card">
+    <h2>ABOUT RNHS</h2>
+    <p>
+      Rosales National High School is a public secondary school dedicated to academic excellence, character formation, and community involvement.
+    </p>
+  </div>
+
+  <!-- STRANDS -->
+  <div class="card">
+    <h2>SENIOR HIGH SCHOOL STRANDS</h2>
+    <div class="btn-group">
+      
+      <div class="btn">STEM</div>
+      <div class="btn">ABM</div>
+      <div class="btn">HUMSS</div>
+      <div class="btn">GAS</div>
+      <div class="btn">TVL</div>
+      
+    </div>
+  </div>
+
+  <!-- FACILITIES -->
+  <div class="card">
+    <h2>SCHOOL FACILITIES</h2>
+    <div class="btn-group">
+      <div class="btn">Library</div>
+      <div class="btn">Science Laboratory</div>
+      <div class="btn">Computer Lab</div>
+      <div class="btn">Gymnasium</div>
+      <div class="btn">Canteen</div>
+    </div>
+  </div>
+
+  <!-- HISTORY -->
+  <div class="card">
+    <h2>HISTORY</h2>
+    <p>
+      Rosales National High School was established to serve the educational needs of the youth in Rosales. Through the years, RNHS has continuously improved its academic programs and facilities to provide quality education for all students.
+    </p>
+  </div>
+
+</div> 
+
+<button>
+        <a href="web developer.html" style="text-decoration:none;color:white;">
+            Design by Shula Nicolas
+        </a>
+    </button>
+<footer>
+  © 2026 Rosales National High School
+</footer>
+
+</body>
+</html>

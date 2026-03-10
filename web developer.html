@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Developer Resume</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#e6e8ec;
+  padding:40px;
+}
+
+/* MAIN RESUME */
+.resume{
+  max-width:1000px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:300px 1fr;
+  background:#fff;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* LEFT SIDEBAR */
+.sidebar{
+  background:#0f1b2d;
+  color:#fff;
+  padding:30px;
+}
+
+.profile-img{
+  width:250px;
+  height:250px;
+  border-radius:80%;
+  border:5px solid #38bdf8;
+  margin-bottom:50px;
+}
+
+.sidebar h3{
+  font-size:14px;
+  letter-spacing:2px;
+  margin:25px 0 15px;
+  color:#38bdf8;
+}
+
+.sidebar p{
+  font-size:13px;
+  margin-bottom:8px;
+  color:#cbd5e1;
+}
+
+/* SKILLS */
+.skill{
+  margin-bottom:15px;
+}
+
+.skill span{
+  font-size:12px;
+}
+
+.progress{
+  background:#1e293b;
+  height:8px;
+  border-radius:20px;
+  margin-top:5px;
+  overflow:hidden;
+}
+
+.progress div{
+  height:100%;
+  background:#38bdf8;
+  border-radius:20px;
+}
+
+/* RIGHT CONTENT */
+.main{
+  padding:50px;
+}
+
+.main h1{
+  font-size:36px;
+  font-weight:800;
+}
+
+.main h2{
+  font-size:16px;
+  font-weight:400;
+  color:#777;
+  margin-bottom:25px;
+}
+
+.section{
+  margin-bottom:30px;
+}
+
+.section h3{
+  font-size:15px;
+  border-left:4px solid #38bdf8;
+  padding-left:10px;
+  margin-bottom:15px;
+  font-weight:600;
+}
+
+.section p{
+  font-size:13px;
+  color:#444;
+  line-height:1.6;
+}
+
+.job{
+  margin-bottom:18px;
+}
+
+.job h4{
+  font-size:14px;
+  font-weight:600;
+}
+
+.job span{
+  font-size:12px;
+  color:#888;
+}
+
+/* Responsive */
+@media(max-width:800px){
+  .resume{
+    grid-template-columns:1fr;
+  }
+  .main{
+    padding:30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+  <!-- LEFT SIDE -->
+  <div class="sidebar">
+
+    <img src="c:\Users\Admin\Desktop\shula websites\9cd412f2-ba18-4971-8758-78ec309a2649.jfif" alt="Profile" class="profile-img">
+
+    <h3>CONTACT</h3>
+    <p>Email: nclsshula@gmail.com</p>
+    <p>Phone: 09956320227</p>
+    <p>Location: Carmay East Rosales Pangasinan</p>
+
+    <h3>SKILLS</h3>
+
+    <div class="skill">
+      <span>Typing Skills</span>
+      <div class="progress"><div style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>Communication Skills</span>
+      <div class="progress"><div style="width:85%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>Basic Graphic Design</span>
+      <div class="progress"><div style="width:80%"></div></div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="main">
+
+    <h1>Jhulamite V. Nicolas</h1>
+    <h2>Professional Web Developer</h2>
+
+    <div class="section">
+      <h3>PROFILE SUMMARY</h3>
+      <p>
+        Passionate web developer with strong expertise in HTML, CSS, and modern UI design.
+        Dedicated to building responsive, user-friendly, and visually appealing websites.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>WORK EXPERIENCE</h3>
+
+      <div class="job">
+        <h4>Front-End Developer</h4>
+        <span>2024 – Present</span>
+        <p>
+          Developed responsive websites, optimized performance,
+          and improved user interface design for client projects.
+        </p>
+      </div>
+
+      <div class="job">
+        <h4>Freelance Web Designer</h4>
+        <span>2023 – 2024</span>
+        <p>
+          Designed modern portfolio and business websites using HTML and CSS,
+          ensuring mobile responsiveness and clean layout structure.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <h3>EDUCATION</h3>
+      <div class="job">
+        <h4>12 - ICT Charles Babbage</h4>
+        <span>Rosales National High School</span>
+        <p>Technical Vocational Livelihood (TVL)</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
